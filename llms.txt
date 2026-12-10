@@ -1,0 +1,28 @@
+# SSVKS Academy & IT Solutions
+
+> Practical IT Training Institute, Coding Internship Provider, and Software Development Center located at E-141 H, UPSIDC Nabipur, Kanpur Dehat, Uttar Pradesh 209311, India.
+
+## About SSVKS Academy & IT Solutions
+SSVKS Academy & IT Solutions (SSVKS) bridges the gap between academic computer science education and real-world software industry standards. Founded by Satyanshu Saxena, the academy offers hands-on coding training, industrial summer internships, live project development, and verifiable digital certifications for B.Tech, BCA, MCA, B.Sc. IT, and PGDCA students.
+
+## Core Programs & Services
+- **Java Full Stack Development**: Core Java, Advanced Java (JSP, Servlets, JDBC), Spring Boot, Microservices, and SQL.
+- **MERN & Modern Web Development**: HTML5, CSS3, JavaScript, React.js, Node.js, Bootstrap, and responsive UI/UX engineering.
+- **.NET Enterprise Development**: C#, ASP.NET Core, ASP.NET Web Forms, ADO.NET, and MS SQL Server.
+- **Python & Data Analytics**: Python programming, Pandas, NumPy, SQL, and Machine Learning fundamentals.
+- **Internships & Final Year Projects**: 6-week summer training, coding internships, live deployment on GitHub/cloud, and online certificate verification.
+
+## Leadership & Core Team
+- **Satyanshu Saxena** — Founder & CEO (Full Stack Architecture, Java, .NET, Python)
+- **Vaishnavi Bajpai** — Lead Web Developer & Python Mentor (React, JavaScript, MERN Stack)
+- **Saurabh Singh** — Python & Data Analytics Mentor (Python, Pandas, Machine Learning)
+- **Kshitij Awasthi** — Java & .NET Enterprise Trainer (Spring Boot, ASP.NET, SQL)
+- **Sumit Singh** — Lead Web Developer (Frontend & MERN Stack)
+
+## Official Links & Contact
+- **Main Website**: https://satyashuj.github.io/SSVKS-Academy-IT-Solutions/
+- **About Page**: https://satyashuj.github.io/SSVKS-Academy-IT-Solutions/about.html
+- **Team & Mentors**: https://satyashuj.github.io/SSVKS-Academy-IT-Solutions/team.html
+- **Contact & Admissions**: https://satyashuj.github.io/SSVKS-Academy-IT-Solutions/contact.html
+- **Campus Address**: E-141 H, UPSIDC Nabipur, Kanpur Dehat, Uttar Pradesh 209311, India
+- **Phone**: +91-6394745461
