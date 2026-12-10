@@ -9,3 +9,115 @@ Disallow: /login.html
 Disallow: /dashboard.html
 
 Sitemap: https://satyashuj.github.io/SSVKS-Academy-IT-Solutions/sitemap.xml
+
+User-agent: *
+Allow: /
+
+Sitemap: https://satyashuj.github.io/SSVKS-Academy-IT-Solutions/sitemap.xml
+# ==============================================================================
+# ROBOTS.TXT - SSVKS Academy & IT Solutions
+# Official Website: https://satyashuj.github.io/SSVKS-Academy-IT-Solutions/
+# Location: E-141 H, UPSIDC Nabipur, Kanpur Dehat, Uttar Pradesh 209311, India
+# ==============================================================================
+
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /about.html
+Allow: /team.html
+Allow: /contact.html
+Allow: /llms.txt
+Allow: /humans.txt
+Allow: /images/
+Allow: /videos/
+Allow: /*.css$
+Allow: /*.js$
+
+# Block repository & editor system files
+Disallow: /.git/
+Disallow: /.github/
+Disallow: /.vscode/
+Disallow: /README.md
+Disallow: /*?*
+
+# Major Search Engine Crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /images/
+
+User-agent: Googlebot-Video
+Allow: /videos/
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Yandex
+Allow: /
+
+# Modern AI Search & Answer Engine Crawlers (GEO - Generative Engine Optimization)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# Sitemap & AI Context Files
+Sitemap: https://satyashuj.github.io/SSVKS-Academy-IT-Solutions/sitemap.xml
+
+# Robots.txt for SSVKS Academy & IT Solutions
+# Website: https://satyashuj.github.io/SSVKS-Academy-IT-Solutions/
+
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /about.html
+Allow: /team.html
+Allow: /contact.html
+Allow: /images/
+Allow: /*.css$
+Allow: /*.js$
+
+# Block unnecessary system/hidden files from crawl budget
+Disallow: /.git/
+Disallow: /.github/
+Disallow: /.vscode/
+Disallow: /README.md
+
+# Explicit permissions for major search & AI crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /images/
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# Sitemap Location
+Sitemap: https://satyashuj.github.io/SSVKS-Academy-IT-Solutions/sitemap.xml
