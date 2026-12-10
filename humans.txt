@@ -1,0 +1,16 @@
+/* TEAM */
+Founder & CEO: Satyanshu Saxena
+Organization: SSVKS Academy & IT Solutions
+Location: E-141 H, UPSIDC Nabipur, Kanpur Dehat, Uttar Pradesh 209311, India
+GitHub: https://github.com/satyashuj
+
+/* CORE MENTORS */
+Lead Web Developer: Vaishnavi Bajpai
+Data Analytics Mentor: Saurabh Singh
+Enterprise Trainer: Kshitij Awasthi
+Web Developer: Sumit Singh
+
+/* SITE */
+Last update: 2026-12-10
+Language: English / Hindi
+Standards: HTML5, CSS3, ES6+, Schema.org JSON-LD, OpenGraph
