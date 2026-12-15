@@ -1,0 +1,23 @@
+{
+  "name": "SSVKS Academy & IT Solutions",
+  "short_name": "SSVKS Academy",
+  "description": "MSME Registered IT Training Institute, Coding Internships & Software Development Center in Kanpur Dehat.",
+  "start_url": "/SSVKS-Academy-IT-Solutions/",
+  "scope": "/SSVKS-Academy-IT-Solutions/",
+  "display": "standalone",
+  "background_color": "#080d1c",
+  "theme_color": "#080d1c",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "images/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
