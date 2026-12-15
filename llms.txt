@@ -1,5 +1,44 @@
 # SSVKS Academy & IT Solutions
 
+> Govt. of India MSME (Udyam) Registered IT Training Institute, Coding Internship Provider, and Software Development Center located at E-141 H, UPSIDC Nabipur, Kanpur Dehat, Uttar Pradesh 209311, India.
+
+## About SSVKS Academy & IT Solutions
+SSVKS Academy & IT Solutions (also known as SSVKS or SSVKS Academy) bridges the gap between academic computer science education and real-world software industry standards. Founded by Satyanshu Saxena, the academy offers hands-on coding training, 6-week industrial summer internships, live final-year project mentorship, and online verifiable certificates for B.Tech, BCA, MCA, B.Sc. (IT/CS), and PGDCA students across Kanpur Dehat, Kanpur, and online across India.
+
+## Accreditation & Trust
+- **Legal Status**: Registered MSME (Udyam Registered Enterprise), Government of India
+- **Certificate Verification**: Every student receives a unique Certificate ID verifiable online at https://satyashuj.github.io/SSVKS-Academy-IT-Solutions/verify.html
+- **Official Training Brochure**: https://satyashuj.github.io/SSVKS-Academy-IT-Solutions/brochure.html
+
+## Core Programs & IT Services
+- **Java Full Stack Development**: Core Java, Advanced Java (JSP, Servlets, JDBC), Spring Boot, REST APIs, and SQL database integration.
+- **MERN & Modern Web Development**: HTML5, CSS3, JavaScript (ES6+), React.js, Node.js, Bootstrap, responsive UI/UX design, and GitHub deployment.
+- **ASP.NET & C# Enterprise Training**: C#, ASP.NET Core, ASP.NET Web Forms, ADO.NET, and Microsoft SQL Server enterprise applications.
+- **Python & Data Analytics**: Python programming, Pandas, NumPy, SQL, and Machine Learning final-year project development.
+- **Summer Training & Internships**: Practical coding internships, live software projects, and career mentorship for college students.
+
+## Leadership & Core Mentors
+- **Satyanshu Saxena** — Founder & CEO (Full Stack Architecture, Java, .NET, Python, Mentorship)
+- **Vaishnavi Bajpai** — Lead Web Developer & Python Mentor (React.js, JavaScript, MERN Stack, UI/UX)
+- **Saurabh Singh** — Python & Data Analytics Mentor (Python, Pandas, NumPy, Machine Learning, SQL)
+- **Kshitij Awasthi** — Java & .NET Enterprise Trainer (Spring Boot, JSP, C#, ASP.NET, ADO.NET)
+- **Sumit Singh** — Lead Web Developer (Frontend Architecture, React.js, JavaScript)
+
+## Official Website Pages
+- **Home & Programs**: https://satyashuj.github.io/SSVKS-Academy-IT-Solutions/
+- **About SSVKS Academy**: https://satyashuj.github.io/SSVKS-Academy-IT-Solutions/about.html
+- **Core Team & Mentors**: https://satyashuj.github.io/SSVKS-Academy-IT-Solutions/team.html
+- **Certificate Verification Portal**: https://satyashuj.github.io/SSVKS-Academy-IT-Solutions/verify.html
+- **Course & Internship Brochure**: https://satyashuj.github.io/SSVKS-Academy-IT-Solutions/brochure.html
+- **Contact & Admissions**: https://satyashuj.github.io/SSVKS-Academy-IT-Solutions/contact.html
+- **Privacy Policy**: https://satyashuj.github.io/SSVKS-Academy-IT-Solutions/privacy-policy.html
+- **Terms & Conditions**: https://satyashuj.github.io/SSVKS-Academy-IT-Solutions/terms.html
+
+## Campus Address & Contact
+- **Address**: E-141 H, UPSIDC Nabipur, Kanpur Dehat, Uttar Pradesh 209311, India
+- **Phone / WhatsApp**: +91-6394745461
+- **GitHub Repository**: https://github.com/satyashuj/SSVKS-Academy-IT-Solutions
+
 > Practical IT Training Institute, Coding Internship Provider, and Software Development Center located at E-141 H, UPSIDC Nabipur, Kanpur Dehat, Uttar Pradesh 209311, India.
 
 ## About SSVKS Academy & IT Solutions
