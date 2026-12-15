@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificate Verification | SSVKS Academy & IT Solutions</title>
+    <meta name="description" content="Verify official internship and training certificates issued by SSVKS Academy & IT Solutions (MSME Registered), Kanpur Dehat.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://satyashuj.github.io/SSVKS-Academy-IT-Solutions/verify.html">
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background: radial-gradient(circle at 20% 20%, rgba(135, 92, 255, 0.22), transparent 45%), #080d1c;
+            color: #ffffff;
+            font-family: 'Poppins', sans-serif;
+        }
+        .navbar {
+            background: #111a32;
+            padding: 16px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            border-bottom: 1px solid rgba(167, 139, 250, 0.25);
+        }
+        .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+        .logo-img { width: 44px; height: 44px; border-radius: 10px; border: 1.5px solid #60d5ff; }
+        .logo-text { display: flex; flex-direction: column; font-size: 20px; font-weight: 700; color: #a78bfa; line-height: 1.15; }
+        .logo-text span { font-size: 12px; font-weight: 500; color: #ffffff; }
+        .navbar nav a { color: #cbd5e1; text-decoration: none; margin-left: 20px; font-size: 14px; }
+        .navbar nav a:hover { color: #60d5ff; }
+
+        .verify-section {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 50px 20px;
+        }
+        .verify-card {
+            max-width: 520px;
+            width: 100%;
+            background: linear-gradient(145deg, #151f39, #0f172a);
+            border: 1px solid rgba(135, 92, 255, 0.45);
+            border-radius: 22px;
+            padding: 38px 28px;
+            text-align: center;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+        }
+        .msme-tag {
+            display: inline-block;
+            background: rgba(16, 185, 129, 0.15);
+            border: 1px solid rgba(16, 185, 129, 0.45);
+            color: #64e8b5;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 4px 14px;
+            border-radius: 20px;
+            margin-bottom: 14px;
+        }
+        h1 { font-size: 26px; margin-bottom: 8px; }
+        p { color: #94a3b8; font-size: 14px; margin-bottom: 24px; }
+        input {
+            width: 100%;
+            padding: 13px 16px;
+            border-radius: 10px;
+            border: 1px solid rgba(96, 213, 255, 0.35);
+            background: #080d1c;
+            color: #ffffff;
+            font-size: 15px;
+            margin-bottom: 14px;
+            outline: none;
+        }
+        input:focus { border-color: #875cff; }
+        button {
+            width: 100%;
+            padding: 13px;
+            border: none;
+            border-radius: 10px;
+            background: linear-gradient(90deg, #875cff, #35bce9);
+            color: #ffffff;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .result-box {
+            margin-top: 20px;
+            padding: 16px;
+            border-radius: 12px;
+            display: none;
+            text-align: left;
+            font-size: 13.5px;
+            line-height: 1.7;
+        }
+        .valid {
+            background: rgba(16, 185, 129, 0.12);
+            border: 1px solid #10b981;
+            color: #d1fae5;
+        }
+        .invalid {
+            background: rgba(239, 68, 68, 0.12);
+            border: 1px solid #ef4444;
+            color: #fecaca;
+        }
+        footer {
+            background: #111a32;
+            color: #94a3b8;
+            text-align: center;
+            padding: 25px 20px;
+            font-size: 13px;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+        }
+    </style>
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="Logo" class="logo-img">
+            <div class="logo-text">SSVKS <span>SSVKS Academy & IT Solutions</span></div>
+        </a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="team.html">Team</a>
+            <a href="verify.html" style="color:#60d5ff;">Verify Certificate</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="verify-section">
+        <div class="verify-card">
+            <span class="msme-tag">Govt. of India MSME Registered Enterprise</span>
+            <h1>Certificate Verification</h1>
+            <p>Enter your Certificate ID (e.g., <strong>SSVKS2026001</strong>) to verify authenticity.</p>
+            <input type="text" id="certInput" placeholder="Enter Certificate ID...">
+            <button onclick="verifyCert()">Verify Now</button>
+            <div class="result-box" id="resultBox"></div>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 SSVKS Academy & IT Solutions (MSME Registered) | E-141 H, UPSIDC Nabipur, Kanpur Dehat
+    </footer>
+
+    <script>
+        // Yahan apne students ke verified certificates add karte jayein
+        const certificates = {
+            "SSVKS2026001": {
+                name: "Demo Student",
+                course: "Java Full Stack Development Internship",
+                duration: "6 Weeks",
+                date: "December 2026",
+                status: "Verified & Authentic"
+            }
+        };
+
+        function verifyCert() {
+            const id = document.getElementById("certInput").value.trim().toUpperCase();
+            const box = document.getElementById("resultBox");
+            box.style.display = "block";
+
+            if (certificates[id]) {
+                const c = certificates[id];
+                box.className = "result-box valid";
+                box.innerHTML = `
+                    <strong>✔ Certificate Verified</strong><br>
+                    <strong>Certificate ID:</strong> ${id}<br>
+                    <strong>Student Name:</strong> ${c.name}<br>
+                    <strong>Program:</strong> ${c.course}<br>
+                    <strong>Duration:</strong> ${c.duration} (${c.date})<br>
+                    <strong>Issued By:</strong> SSVKS Academy & IT Solutions (MSME Registered)
+                `;
+            } else {
+                box.className = "result-box invalid";
+                box.innerHTML = `<strong>✖ Record Not Found:</strong> Please check the Certificate ID or contact +91-6394745461.`;
+            }
+        }
+    </script>
+</body>
+</html>
